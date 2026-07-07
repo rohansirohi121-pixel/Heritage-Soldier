@@ -1,0 +1,111 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(251, 248, 242, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 68px;
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.nav__brandMark {
+  color: var(--gold);
+  font-size: 20px;
+}
+.nav__brandText {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--pine-deep);
+  letter-spacing: 0.01em;
+}
+.nav__brandText em { color: var(--ember); font-style: normal; }
+
+.nav__links {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+}
+.nav__link {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+.nav__link:hover { color: var(--ink); }
+.nav__link.is-active { color: var(--pine); border-bottom-color: var(--ember); }
+
+.nav__search {
+  display: flex;
+  align-items: center;
+  background: var(--stone-dim);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 6px 6px 6px 14px;
+  flex-shrink: 0;
+}
+.nav__search input {
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  width: 200px;
+  color: var(--ink);
+}
+.nav__search input:focus { outline: none; }
+.nav__search button {
+  border: none;
+  background: var(--pine);
+  color: var(--stone);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.nav__burger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--pine-deep);
+  cursor: pointer;
+}
+
+@media (max-width: 880px) {
+  .nav__links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--stone);
+    flex-direction: column;
+    gap: 0;
+    border-bottom: 1px solid var(--line);
+    display: none;
+  }
+  .nav__links.is-open { display: flex; }
+  .nav__link {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--line);
+    border-left: 3px solid transparent;
+  }
+  .nav__link.is-active { border-left-color: var(--ember); border-bottom-color: var(--line); }
+  .nav__search { display: none; }
+  .nav__burger { display: block; }
+}

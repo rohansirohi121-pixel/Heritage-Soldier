@@ -1,0 +1,8 @@
+cd C:\Users\rohan\Downloads\heritage_app\frontend
+
+npm start 
+
+
+cd C:\Users\rohan\Downloads\heritage_app\backend
+
+python app.py

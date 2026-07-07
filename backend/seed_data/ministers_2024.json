@@ -1,0 +1,1021 @@
+[
+  {
+    "name": "Narendra Modi",
+    "role": "Prime Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Prime Minister",
+      "Ministry of Personnel, Public Grievances and Pensions",
+      "Department of Atomic Energy",
+      "Department of Space",
+      "All important policy issues"
+    ],
+    "state": "Gujarat",
+    "constituency": "Varanasi (Lok Sabha)",
+    "born": "1950-09-17",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Narendra_Modi_at_Official_Portrait.jpg/220px-Narendra_Modi_at_Official_Portrait.jpg",
+    "_id": "0"
+  },
+  {
+    "name": "Rajnath Singh",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Defence"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Lucknow (Lok Sabha)",
+    "born": "1951-07-10",
+    "photo_url": "",
+    "_id": "1"
+  },
+  {
+    "name": "Amit Shah",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Home Affairs",
+      "Ministry of Cooperation"
+    ],
+    "state": "Gujarat",
+    "constituency": "Gandhinagar (Lok Sabha)",
+    "born": "1964-10-22",
+    "photo_url": "",
+    "_id": "2"
+  },
+  {
+    "name": "Nitin Gadkari",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Road Transport and Highways"
+    ],
+    "state": "Maharashtra",
+    "constituency": "Nagpur (Lok Sabha)",
+    "born": "1957-05-27",
+    "photo_url": "",
+    "_id": "3"
+  },
+  {
+    "name": "J. P. Nadda",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Health and Family Welfare",
+      "Ministry of Chemicals and Fertilizers"
+    ],
+    "state": "Himachal Pradesh",
+    "constituency": "Rajya Sabha",
+    "born": "1969-12-02",
+    "photo_url": "",
+    "_id": "4"
+  },
+  {
+    "name": "Shivraj Singh Chouhan",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Agriculture and Farmers Welfare"
+    ],
+    "state": "Madhya Pradesh",
+    "constituency": "Vidisha (Lok Sabha)",
+    "born": "1959-03-05",
+    "photo_url": "",
+    "_id": "5"
+  },
+  {
+    "name": "Nirmala Sitharaman",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Finance",
+      "Ministry of Corporate Affairs"
+    ],
+    "state": "Karnataka",
+    "constituency": "Rajya Sabha",
+    "born": "1959-08-18",
+    "photo_url": "",
+    "_id": "6"
+  },
+  {
+    "name": "S. Jaishankar",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of External Affairs"
+    ],
+    "state": "Gujarat",
+    "constituency": "Rajya Sabha",
+    "born": "1955-01-09",
+    "photo_url": "",
+    "_id": "7"
+  },
+  {
+    "name": "Manohar Lal Khattar",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Housing and Urban Affairs",
+      "Ministry of Power"
+    ],
+    "state": "Haryana",
+    "constituency": "Karnal (Lok Sabha)",
+    "born": "1954-05-05",
+    "photo_url": "",
+    "_id": "8"
+  },
+  {
+    "name": "H. D. Kumaraswamy",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "JD(S)",
+    "portfolios": [
+      "Ministry of Heavy Industries",
+      "Ministry of Steel"
+    ],
+    "state": "Karnataka",
+    "constituency": "Mandya (Lok Sabha)",
+    "born": "1959-12-16",
+    "photo_url": "",
+    "_id": "9"
+  },
+  {
+    "name": "Piyush Goyal",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Commerce and Industry"
+    ],
+    "state": "Maharashtra",
+    "constituency": "Rajya Sabha",
+    "born": "1964-04-13",
+    "photo_url": "",
+    "_id": "10"
+  },
+  {
+    "name": "Dharmendra Pradhan",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Education"
+    ],
+    "state": "Odisha",
+    "constituency": "Sambalpur (Lok Sabha)",
+    "born": "1969-06-26",
+    "photo_url": "",
+    "_id": "11"
+  },
+  {
+    "name": "Jitan Ram Manjhi",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "HAM(S)",
+    "portfolios": [
+      "Ministry of Micro, Small and Medium Enterprises"
+    ],
+    "state": "Bihar",
+    "constituency": "Gaya (Lok Sabha)",
+    "born": "1944-10-06",
+    "photo_url": "",
+    "_id": "12"
+  },
+  {
+    "name": "Rajiv Ranjan Singh (Lalan Singh)",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "JD(U)",
+    "portfolios": [
+      "Ministry of Panchayati Raj",
+      "Ministry of Fisheries, Animal Husbandry and Dairying"
+    ],
+    "state": "Bihar",
+    "constituency": "Munger (Lok Sabha)",
+    "born": "1965-10-22",
+    "photo_url": "",
+    "_id": "13"
+  },
+  {
+    "name": "Sarbananda Sonowal",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Ports, Shipping and Waterways"
+    ],
+    "state": "Assam",
+    "constituency": "Dibrugarh (Lok Sabha)",
+    "born": "1962-10-31",
+    "photo_url": "",
+    "_id": "14"
+  },
+  {
+    "name": "Dr. Virendra Kumar",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Social Justice and Empowerment"
+    ],
+    "state": "Madhya Pradesh",
+    "constituency": "Tikamgarh (Lok Sabha)",
+    "born": "1954-02-10",
+    "photo_url": "",
+    "_id": "15"
+  },
+  {
+    "name": "Kinjarapu Ram Mohan Naidu",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "TDP",
+    "portfolios": [
+      "Ministry of Civil Aviation"
+    ],
+    "state": "Andhra Pradesh",
+    "constituency": "Srikakulam (Lok Sabha)",
+    "born": "1988-01-05",
+    "photo_url": "",
+    "_id": "16"
+  },
+  {
+    "name": "Prahlad Joshi",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of New and Renewable Energy",
+      "Ministry of Consumer Affairs, Food and Public Distribution"
+    ],
+    "state": "Karnataka",
+    "constituency": "Dharwad (Lok Sabha)",
+    "born": "1964-06-09",
+    "photo_url": "",
+    "_id": "17"
+  },
+  {
+    "name": "Jyotiraditya M. Scindia",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Communications",
+      "Ministry of Development of North Eastern Region"
+    ],
+    "state": "Madhya Pradesh",
+    "constituency": "Guna (Lok Sabha)",
+    "born": "1971-01-01",
+    "photo_url": "",
+    "_id": "18"
+  },
+  {
+    "name": "Ashwini Vaishnaw",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Railways",
+      "Ministry of Electronics and Information Technology",
+      "Ministry of Information and Broadcasting"
+    ],
+    "state": "Odisha",
+    "constituency": "Rajya Sabha",
+    "born": "1970-07-18",
+    "photo_url": "",
+    "_id": "19"
+  },
+  {
+    "name": "Annapurna Devi",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Women and Child Development"
+    ],
+    "state": "Jharkhand",
+    "constituency": "Kodarma (Lok Sabha)",
+    "born": "1956-07-16",
+    "photo_url": "",
+    "_id": "20"
+  },
+  {
+    "name": "Chirag Paswan",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "LJP(RV)",
+    "portfolios": [
+      "Ministry of Food Processing Industries"
+    ],
+    "state": "Bihar",
+    "constituency": "Hajipur (Lok Sabha)",
+    "born": "1982-10-31",
+    "photo_url": "",
+    "_id": "21"
+  },
+  {
+    "name": "C. R. Patil",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Jal Shakti"
+    ],
+    "state": "Gujarat",
+    "constituency": "Navsari (Lok Sabha)",
+    "born": "1955-09-04",
+    "photo_url": "",
+    "_id": "22"
+  },
+  {
+    "name": "Giriraj Singh",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Textiles"
+    ],
+    "state": "Bihar",
+    "constituency": "Begusarai (Lok Sabha)",
+    "born": "1952-12-01",
+    "photo_url": "",
+    "_id": "23"
+  },
+  {
+    "name": "G. Kishan Reddy",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Coal",
+      "Ministry of Mines"
+    ],
+    "state": "Telangana",
+    "constituency": "Secunderabad (Lok Sabha)",
+    "born": "1960-07-12",
+    "photo_url": "",
+    "_id": "24"
+  },
+  {
+    "name": "Dr. Mansukh Mandaviya",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Labour and Employment",
+      "Ministry of Youth Affairs and Sports"
+    ],
+    "state": "Gujarat",
+    "constituency": "Porbandar (Lok Sabha)",
+    "born": "1972-06-01",
+    "photo_url": "",
+    "_id": "25"
+  },
+  {
+    "name": "Suresh Prabhu",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Environment, Forest and Climate Change"
+    ],
+    "state": "Maharashtra",
+    "constituency": "Rajya Sabha",
+    "born": "1953-07-11",
+    "photo_url": "",
+    "_id": "26"
+  },
+  {
+    "name": "Kiren Rijiju",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Parliamentary Affairs",
+      "Ministry of Minority Affairs"
+    ],
+    "state": "Arunachal Pradesh",
+    "constituency": "Arunachal West (Lok Sabha)",
+    "born": "1971-11-19",
+    "photo_url": "",
+    "_id": "27"
+  },
+  {
+    "name": "Hardeep Singh Puri",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Petroleum and Natural Gas"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Rajya Sabha",
+    "born": "1952-02-15",
+    "photo_url": "",
+    "_id": "28"
+  },
+  {
+    "name": "Dr. L. Murugan",
+    "role": "Minister of State (Independent Charge)",
+    "category": "MoS (Independent Charge)",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Fisheries, Animal Husbandry and Dairying (IC)"
+    ],
+    "state": "Tamil Nadu",
+    "constituency": "Rajya Sabha",
+    "born": "1966-10-03",
+    "photo_url": "",
+    "_id": "29"
+  },
+  {
+    "name": "Ravneet Singh Bittu",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Railways",
+      "Ministry of Food Processing Industries"
+    ],
+    "state": "Punjab",
+    "constituency": "Ludhiana (Lok Sabha)",
+    "born": "1983-11-04",
+    "photo_url": "",
+    "_id": "30"
+  },
+  {
+    "name": "Shantanu Thakur",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Ports, Shipping and Waterways"
+    ],
+    "state": "West Bengal",
+    "constituency": "Bangaon (Lok Sabha)",
+    "born": "1979-11-22",
+    "photo_url": "",
+    "_id": "31"
+  },
+  {
+    "name": "Nityanand Rai",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Home Affairs"
+    ],
+    "state": "Bihar",
+    "constituency": "Ujiarpur (Lok Sabha)",
+    "born": "1966-04-15",
+    "photo_url": "",
+    "_id": "32"
+  },
+  {
+    "name": "Anupriya Patel",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "Apna Dal (S)",
+    "portfolios": [
+      "Ministry of Health and Family Welfare",
+      "Ministry of Chemicals and Fertilizers"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Mirzapur (Lok Sabha)",
+    "born": "1981-04-28",
+    "photo_url": "",
+    "_id": "33"
+  },
+  {
+    "name": "V. Somanna",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Jal Shakti",
+      "Ministry of Railways"
+    ],
+    "state": "Karnataka",
+    "constituency": "Chamrajanagar (Lok Sabha)",
+    "born": "1952-06-10",
+    "photo_url": "",
+    "_id": "34"
+  },
+  {
+    "name": "Dr. Chandra Sekhar Pemmasani",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "TDP",
+    "portfolios": [
+      "Ministry of Rural Development",
+      "Ministry of Communications"
+    ],
+    "state": "Andhra Pradesh",
+    "constituency": "Guntur (Lok Sabha)",
+    "born": "1961-03-29",
+    "photo_url": "",
+    "_id": "35"
+  },
+  {
+    "name": "S. P. Singh Baghel",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Fisheries, Animal Husbandry and Dairying",
+      "Ministry of Panchayati Raj"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Agra (Lok Sabha)",
+    "born": "1967-09-19",
+    "photo_url": "",
+    "_id": "36"
+  },
+  {
+    "name": "Suresh Gopi",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Petroleum and Natural Gas",
+      "Ministry of Tourism"
+    ],
+    "state": "Kerala",
+    "constituency": "Thrissur (Lok Sabha)",
+    "born": "1958-06-26",
+    "photo_url": "",
+    "_id": "37"
+  },
+  {
+    "name": "L. S. Tejasvi Surya",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of New and Renewable Energy"
+    ],
+    "state": "Karnataka",
+    "constituency": "Bangalore South (Lok Sabha)",
+    "born": "1990-11-22",
+    "photo_url": "",
+    "_id": "38"
+  },
+  {
+    "name": "Bandi Sanjay Kumar",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Home Affairs"
+    ],
+    "state": "Telangana",
+    "constituency": "Karimnagar (Lok Sabha)",
+    "born": "1971-06-12",
+    "photo_url": "",
+    "_id": "39"
+  },
+  {
+    "name": "Kamaljit Saini",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Electronics and Information Technology",
+      "Ministry of Health and Family Welfare"
+    ],
+    "state": "Rajasthan",
+    "constituency": "Moradabad (Lok Sabha)",
+    "born": "1974-05-12",
+    "photo_url": "",
+    "_id": "40"
+  },
+  {
+    "name": "Raksha Nikhil Khadse",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Youth Affairs and Sports"
+    ],
+    "state": "Maharashtra",
+    "constituency": "Raver (Lok Sabha)",
+    "born": "1987-10-01",
+    "photo_url": "",
+    "_id": "41"
+  },
+  {
+    "name": "Sukanta Majumdar",
+    "role": "Minister of State (Independent Charge)",
+    "category": "MoS (Independent Charge)",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Education (IC)",
+      "Ministry of Development of North Eastern Region (IC)"
+    ],
+    "state": "West Bengal",
+    "constituency": "Balurghat (Lok Sabha)",
+    "born": "1978-12-10",
+    "photo_url": "",
+    "_id": "42"
+  },
+  {
+    "name": "Savitri Thakur",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Tribal Affairs",
+      "Ministry of Women and Child Development"
+    ],
+    "state": "Madhya Pradesh",
+    "constituency": "Dindori (Lok Sabha)",
+    "born": "1970-01-25",
+    "photo_url": "",
+    "_id": "43"
+  },
+  {
+    "name": "Tokhan Sahu",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Housing and Urban Affairs"
+    ],
+    "state": "Chhattisgarh",
+    "constituency": "Bilaspur (Lok Sabha)",
+    "born": "1971-06-15",
+    "photo_url": "",
+    "_id": "44"
+  },
+  {
+    "name": "Raj Bhushan Choudhary",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "JD(U)",
+    "portfolios": [
+      "Ministry of Jal Shakti",
+      "Ministry of Minority Affairs"
+    ],
+    "state": "Bihar",
+    "constituency": "West Champaran (Lok Sabha)",
+    "born": "1967-04-02",
+    "photo_url": "",
+    "_id": "45"
+  },
+  {
+    "name": "Murlidhar Mohol",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Civil Aviation",
+      "Ministry of Cooperation"
+    ],
+    "state": "Maharashtra",
+    "constituency": "Pune (Lok Sabha)",
+    "born": "1978-07-11",
+    "photo_url": "",
+    "_id": "46"
+  },
+  {
+    "name": "George Kurian",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Minority Affairs",
+      "Ministry of Fisheries, Animal Husbandry and Dairying"
+    ],
+    "state": "Kerala",
+    "constituency": "Rajya Sabha",
+    "born": "1971-11-11",
+    "photo_url": "",
+    "_id": "47"
+  },
+  {
+    "name": "Pauri Oram",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Tribal Affairs"
+    ],
+    "state": "Odisha",
+    "constituency": "Sundargarh (Lok Sabha)",
+    "born": "1961-02-28",
+    "photo_url": "",
+    "_id": "48"
+  },
+  {
+    "name": "Prathap Chandra Sarangi",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Micro, Small and Medium Enterprises",
+      "Ministry of Sea-Food, Animal Husbandry"
+    ],
+    "state": "Odisha",
+    "constituency": "Balasore (Lok Sabha)",
+    "born": "1955-05-05",
+    "photo_url": "",
+    "_id": "49"
+  },
+  {
+    "name": "Nishith Pramanik",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Home Affairs"
+    ],
+    "state": "West Bengal",
+    "constituency": "Cooch Behar (Lok Sabha)",
+    "born": "1987-11-10",
+    "photo_url": "",
+    "_id": "50"
+  },
+  {
+    "name": "Anita Bind (Dholakia)",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Jal Shakti"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Mirzapur (Lok Sabha)",
+    "born": "1974-12-26",
+    "photo_url": "",
+    "_id": "51"
+  },
+  {
+    "name": "Niamu Ray Kiraku",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Education"
+    ],
+    "state": "Andhra Pradesh",
+    "constituency": "Rajya Sabha",
+    "born": "1973-04-10",
+    "photo_url": "",
+    "_id": "52"
+  },
+  {
+    "name": "Harsh Malhotra",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of External Affairs",
+      "Ministry of Railway"
+    ],
+    "state": "Delhi",
+    "constituency": "East Delhi (Lok Sabha)",
+    "born": "1972-10-01",
+    "photo_url": "",
+    "_id": "53"
+  },
+  {
+    "name": "Durga Das Uikey",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Tribal Affairs",
+      "Ministry of Fisheries, Animal Husbandry and Dairying"
+    ],
+    "state": "Chhattisgarh",
+    "constituency": "Bastar (Lok Sabha)",
+    "born": "1961-01-25",
+    "photo_url": "",
+    "_id": "54"
+  },
+  {
+    "name": "Ravi Shankar Prasad",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Law and Justice"
+    ],
+    "state": "Bihar",
+    "constituency": "Patna Sahib (Lok Sabha)",
+    "born": "1954-08-30",
+    "photo_url": "",
+    "_id": "55"
+  },
+  {
+    "name": "Dr. Jitendra Singh",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Science and Technology",
+      "Ministry of Earth Sciences",
+      "PMO"
+    ],
+    "state": "Jammu and Kashmir",
+    "constituency": "Udhampur (Lok Sabha)",
+    "born": "1956-08-12",
+    "photo_url": "",
+    "_id": "56"
+  },
+  {
+    "name": "Arjun Ram Meghwal",
+    "role": "Minister of State (Independent Charge)",
+    "category": "MoS (Independent Charge)",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Law and Justice (IC)",
+      "Ministry of Culture (IC)"
+    ],
+    "state": "Rajasthan",
+    "constituency": "Bikaner (Lok Sabha)",
+    "born": "1953-12-25",
+    "photo_url": "",
+    "_id": "57"
+  },
+  {
+    "name": "Meenakshi Lekhi",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of External Affairs",
+      "Ministry of Culture"
+    ],
+    "state": "Delhi",
+    "constituency": "New Delhi (Lok Sabha)",
+    "born": "1967-07-22",
+    "photo_url": "",
+    "_id": "58"
+  },
+  {
+    "name": "Dr. Bharati Pawar",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Health and Family Welfare"
+    ],
+    "state": "Maharashtra",
+    "constituency": "Dindori (Lok Sabha)",
+    "born": "1973-10-12",
+    "photo_url": "",
+    "_id": "59"
+  },
+  {
+    "name": "Kamlesh Paswan",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Rural Development"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Bansgaon (Lok Sabha)",
+    "born": "1972-12-10",
+    "photo_url": "",
+    "_id": "60"
+  },
+  {
+    "name": "Bhupesh Baghel",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Steel"
+    ],
+    "state": "Chhattisgarh",
+    "constituency": "Rajnandgaon (Lok Sabha)",
+    "born": "1964-08-23",
+    "photo_url": "",
+    "_id": "61"
+  },
+  {
+    "name": "Satish Dubey",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Coal",
+      "Ministry of Mines"
+    ],
+    "state": "Jharkhand",
+    "constituency": "Rajya Sabha",
+    "born": "1965-09-10",
+    "photo_url": "",
+    "_id": "62"
+  },
+  {
+    "name": "Sanjay Seth",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Defence"
+    ],
+    "state": "Jharkhand",
+    "constituency": "Ranchi (Lok Sabha)",
+    "born": "1972-11-11",
+    "photo_url": "",
+    "_id": "63"
+  },
+  {
+    "name": "Ravindra Chaubey",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Cooperation"
+    ],
+    "state": "Bihar",
+    "constituency": "Maharajganj (Lok Sabha)",
+    "born": "1962-03-25",
+    "photo_url": "",
+    "_id": "64"
+  },
+  {
+    "name": "Kirti Vardhan Singh",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of External Affairs",
+      "Ministry of Environment, Forest and Climate Change"
+    ],
+    "state": "Uttar Pradesh",
+    "constituency": "Gonda (Lok Sabha)",
+    "born": "1968-08-11",
+    "photo_url": "",
+    "_id": "65"
+  },
+  {
+    "name": "Ajay Tamta",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Road Transport and Highways"
+    ],
+    "state": "Uttarakhand",
+    "constituency": "Almora (Lok Sabha)",
+    "born": "1964-12-05",
+    "photo_url": "",
+    "_id": "66"
+  },
+  {
+    "name": "Rao Inderjit Singh",
+    "role": "Minister of State (Independent Charge)",
+    "category": "MoS (Independent Charge)",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Statistics and Programme Implementation (IC)",
+      "Ministry of Planning (IC)"
+    ],
+    "state": "Haryana",
+    "constituency": "Gurugram (Lok Sabha)",
+    "born": "1951-08-05",
+    "photo_url": "",
+    "_id": "67"
+  },
+  {
+    "name": "Dr. Sukanta Majumdar",
+    "role": "Minister of State",
+    "category": "Minister of State",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Education"
+    ],
+    "state": "West Bengal",
+    "constituency": "Balurghat (Lok Sabha)",
+    "born": "1978-12-10",
+    "photo_url": "",
+    "_id": "68"
+  },
+  {
+    "name": "Annpurna Devi",
+    "role": "Cabinet Minister",
+    "category": "Cabinet Minister",
+    "party": "BJP",
+    "portfolios": [
+      "Ministry of Women and Child Development"
+    ],
+    "state": "Jharkhand",
+    "constituency": "Kodarma (Lok Sabha)",
+    "born": "1956-07-16",
+    "photo_url": "",
+    "_id": "69"
+  }
+]

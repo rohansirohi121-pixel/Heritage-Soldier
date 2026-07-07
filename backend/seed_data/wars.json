@@ -1,0 +1,99 @@
+[
+  {
+    "name": "First Indo-Pak War (Kashmir War)",
+    "short_name": "1947-48 War",
+    "year_start": 1947,
+    "year_end": 1949,
+    "date_range": "October 1947 – January 1949",
+    "countries_involved": ["India", "Pakistan"],
+    "cause": "After Partition, Pakistan-backed tribal militias invaded the princely state of Jammu & Kashmir to force its accession to Pakistan. Maharaja Hari Singh sought India's help and signed the Instrument of Accession, prompting Indian military intervention.",
+    "outcome": "UN-brokered ceasefire came into effect on 1 January 1949. The Line of Control (LoC) was established, dividing Kashmir between India and Pakistan. Pakistan retained control over what is now called Pakistan-occupied Kashmir (PoK). The Kashmir issue remained unresolved.",
+    "key_battles": [
+      { "name": "Battle of Badgam", "location": "Srinagar, Kashmir", "result": "India held the airfield, crucial for reinforcement" },
+      { "name": "Defence of Srinagar", "location": "Srinagar", "result": "Indian forces secured the city" }
+    ],
+    "result_summary": "Ceasefire — Status quo with LoC established",
+    "treaty": "UN-brokered ceasefire, January 1, 1949"
+  },
+  {
+    "name": "Sino-Indian War",
+    "short_name": "Sino-Indian War 1962",
+    "year_start": 1962,
+    "year_end": 1962,
+    "date_range": "October – November 1962",
+    "countries_involved": ["India", "China"],
+    "cause": "Long-standing border dispute over the Himalayan frontier, particularly the McMahon Line in the eastern sector (NEFA, now Arunachal Pradesh) and Aksai Chin in the western sector (Ladakh). Tensions escalated after India granted asylum to the Dalai Lama in 1959.",
+    "outcome": "China launched a surprise offensive in October 1962 across both fronts. Indian forces, under-equipped for high-altitude warfare, suffered setbacks. China declared a unilateral ceasefire on 21 November 1962. China retained control of Aksai Chin, while India held most of NEFA. The war exposed serious gaps in India's military preparedness.",
+    "key_battles": [
+      { "name": "Battle of Rezang La", "location": "Ladakh", "result": "Major Shaitan Singh's company fought to the last man; PVC awarded" },
+      { "name": "Battle of Walong", "location": "NEFA (Arunachal Pradesh)", "result": "Fierce resistance despite eventual withdrawal" }
+    ],
+    "result_summary": "Chinese unilateral ceasefire — Line of Actual Control (LAC) established",
+    "treaty": "No formal treaty; LAC remains a working boundary"
+  },
+  {
+    "name": "Second Indo-Pak War",
+    "short_name": "1965 War",
+    "year_start": 1965,
+    "year_end": 1965,
+    "date_range": "August – September 1965",
+    "countries_involved": ["India", "Pakistan"],
+    "cause": "Pakistan launched 'Operation Gibraltar' in August 1965, sending infiltrators disguised as locals into Indian-administered Kashmir to incite rebellion. Tensions had already been simmering since clashes in the Rann of Kutch earlier that year.",
+    "outcome": "Fighting lasted just over two weeks across Punjab, Rajasthan, and the Lahore/Sialkot sectors. A UN-brokered ceasefire was declared on 22 September 1965. The Tashkent Declaration was signed in January 1966 under Soviet mediation, restoring pre-war positions. Neither side gained significant territory.",
+    "key_battles": [
+      { "name": "Battle of Asal Uttar", "location": "Punjab, India", "result": "Decisive Indian victory, large tank losses for Pakistan" },
+      { "name": "Battle of Chawinda", "location": "Sialkot sector", "result": "One of the largest tank battles since WWII" }
+    ],
+    "result_summary": "Status quo ante bellum — Tashkent Declaration",
+    "treaty": "Tashkent Declaration, January 1966"
+  },
+  {
+    "name": "Indo-Pak War of 1971 (Bangladesh Liberation War)",
+    "short_name": "Indo-Pak War 1971",
+    "year_start": 1971,
+    "year_end": 1971,
+    "date_range": "December 3–16, 1971",
+    "countries_involved": ["India", "Pakistan", "Bangladesh"],
+    "cause": "Political crisis in East Pakistan after the Awami League, led by Mujibur Rahman, won the 1970 election but was denied power by West Pakistan. A brutal military crackdown followed, causing millions of refugees to flee into India. India backed the Bangladeshi independence movement. Pakistan launched pre-emptive air strikes on India on 3 December 1971, triggering full-scale war.",
+    "outcome": "India achieved a decisive victory in just 13 days. Pakistani forces in Dhaka surrendered on 16 December 1971, with over 90,000 Pakistani soldiers taken as prisoners of war — the largest surrender since WWII. Bangladesh was born as an independent nation. This is widely regarded as India's greatest military victory.",
+    "key_battles": [
+      { "name": "Battle of Longewala", "location": "Rajasthan", "result": "Small Indian post held off a much larger Pakistani armoured assault" },
+      { "name": "Battle of Basantar", "location": "Punjab sector", "result": "Indian armoured victory; 2/Lt Arun Khetarpal awarded PVC posthumously" },
+      { "name": "Fall of Dhaka", "location": "East Pakistan", "result": "Pakistani forces surrendered, ending the war" }
+    ],
+    "result_summary": "Decisive Indian victory — Creation of Bangladesh",
+    "treaty": "Simla Agreement, 1972",
+    "pow_count": "90,000+ Pakistani soldiers captured"
+  },
+  {
+    "name": "Kargil War",
+    "short_name": "Kargil War 1999",
+    "year_start": 1999,
+    "year_end": 1999,
+    "date_range": "May – July 1999",
+    "countries_involved": ["India", "Pakistan"],
+    "cause": "Pakistani soldiers and Pakistan-backed infiltrators secretly crossed the Line of Control and occupied strategic high-altitude posts in the Kargil and Drass sectors of Jammu & Kashmir, aiming to cut off the link between Kashmir and Ladakh.",
+    "outcome": "India launched 'Operation Vijay' to evict the infiltrators, fighting in extremely difficult high-altitude terrain (15,000–18,000 ft). After nearly three months of intense fighting, Indian forces recaptured all key posts including Tiger Hill and Point 4875. India declared victory on 26 July 1999, now commemorated annually as Kargil Vijay Diwas.",
+    "key_battles": [
+      { "name": "Battle of Tiger Hill", "location": "Drass sector", "result": "Recaptured by Indian forces on 4 July 1999" },
+      { "name": "Battle for Point 4875", "location": "Drass sector", "result": "Captured; Capt. Vikram Batra martyred here" },
+      { "name": "Batalik sector operations", "location": "Batalik", "result": "Khalubar and Jubar Top recaptured" }
+    ],
+    "result_summary": "Indian military and diplomatic victory",
+    "casualties_india": "527 soldiers killed (official figure)",
+    "pvc_awarded": 4
+  },
+  {
+    "name": "Operation Sindoor",
+    "short_name": "Operation Sindoor 2025",
+    "year_start": 2025,
+    "year_end": 2025,
+    "date_range": "May 7–10, 2025",
+    "countries_involved": ["India", "Pakistan"],
+    "cause": "Launched in direct response to the Pahalgam terror attack on 22 April 2025, which killed 26 civilians. India conducted precision strikes targeting terror infrastructure across the border.",
+    "outcome": "The operation spanned approximately four days, aiming to dismantle terror camps and send a strong deterrence message. It marked one of India's most significant counter-terror military responses in recent years.",
+    "key_battles": [],
+    "result_summary": "Precision strike campaign against terror infrastructure",
+    "note": "Recent operation — details continue to be updated as more information becomes publicly available."
+  }
+]

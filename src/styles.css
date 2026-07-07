@@ -1,0 +1,138 @@
+/* ════════════════════════════════════════════════════════════════
+   BHARAT SMARAN — Design Tokens
+   A memorial-archive aesthetic: warm stone, engraved plaques,
+   deep pine green + ember saffron + gold-leaf accents.
+   Deliberately NOT literal tricolor blocks — accent-based instead.
+   ════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* Color tokens */
+  --stone:        #FBF8F2;   /* warm ivory background, like aged paper/stone */
+  --stone-dim:    #F1ECE0;   /* secondary surface */
+  --plaque:       #FFFDF8;   /* card surface, slightly brighter than bg */
+  --ink:          #1A1A1A;   /* primary text, near-black */
+  --ink-soft:     #5B564C;   /* secondary text, warm grey */
+  --pine:         #1B4332;   /* deep green — primary brand color */
+  --pine-deep:    #102A20;   /* darker green for depth/shadows */
+  --ember:        #D9622B;   /* saffron-ember accent */
+  --ember-soft:   #F2D9C8;   /* light ember tint for backgrounds */
+  --gold:         #B8902E;   /* gold-leaf — used sparingly for honors/awards */
+  --gold-soft:    #EFE0B8;
+  --line:         #E3DCC9;   /* hairline border color */
+  --shadow-soft:  rgba(26, 26, 26, 0.08);
+  --shadow-deep:  rgba(16, 42, 32, 0.18);
+
+  /* Typography */
+  --font-display: 'Cormorant', Georgia, serif;
+  --font-body:    'Source Sans 3', -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--stone);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle paper-grain texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--pine-deep);
+  letter-spacing: 0.01em;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ember);
+  font-weight: 500;
+}
+
+.divider {
+  height: 1px;
+  background: var(--line);
+  border: none;
+  margin: 0;
+}
+
+.divider--gold {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold) 20%, var(--gold) 80%, transparent);
+}
+
+/* ── Buttons ────────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 3px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: all 0.2s ease;
+}
+.btn--primary {
+  background: var(--pine);
+  color: var(--stone);
+}
+.btn--primary:hover { background: var(--pine-deep); }
+.btn--outline {
+  background: transparent;
+  border-color: var(--pine);
+  color: var(--pine);
+}
+.btn--outline:hover { background: var(--pine); color: var(--stone); }
+
+/* ── Scrollbar ──────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--stone-dim); }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-soft); }
+
+/* ── Focus visibility (accessibility) ──────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--ember);
+  outline-offset: 2px;
+}
+
+/* ── Reduced motion respect ────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ── Responsive base ────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .container { padding: 0 18px; }
+}

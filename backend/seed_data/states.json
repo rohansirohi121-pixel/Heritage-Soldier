@@ -1,0 +1,122 @@
+[
+  {
+    "state_name": "Jammu and Kashmir",
+    "capital": "Srinagar (Summer) / Jammu (Winter)",
+    "type": "Union Territory",
+    "bordering_countries": ["Pakistan", "China"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 33.7782, "lng": 76.5762 },
+    "related_wars": ["First Indo-Pak War (Kashmir War)", "Second Indo-Pak War", "Kargil War"],
+    "note": "Most contested border region in India's modern history; site of all four major Indo-Pak wars in some form."
+  },
+  {
+    "state_name": "Ladakh",
+    "capital": "Leh",
+    "type": "Union Territory",
+    "bordering_countries": ["Pakistan", "China"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 34.1526, "lng": 77.5770 },
+    "related_wars": ["Sino-Indian War", "Kargil War"],
+    "note": "Home to Rezang La and Siachen Glacier — among the highest battlefields on Earth."
+  },
+  {
+    "state_name": "Punjab",
+    "capital": "Chandigarh",
+    "type": "State",
+    "bordering_countries": ["Pakistan"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 31.1471, "lng": 75.3412 },
+    "related_wars": ["Second Indo-Pak War", "Indo-Pak War of 1971 (Bangladesh Liberation War)"],
+    "note": "Key battleground in 1965 war (Asal Uttar, Chawinda) and the 1971 conflict."
+  },
+  {
+    "state_name": "Rajasthan",
+    "capital": "Jaipur",
+    "type": "State",
+    "bordering_countries": ["Pakistan"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 27.0238, "lng": 74.2179 },
+    "related_wars": ["Indo-Pak War of 1971 (Bangladesh Liberation War)"],
+    "note": "Site of the Battle of Longewala, immortalised in the film 'Border'."
+  },
+  {
+    "state_name": "Gujarat",
+    "capital": "Gandhinagar",
+    "type": "State",
+    "bordering_countries": ["Pakistan"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 22.2587, "lng": 71.1924 },
+    "related_wars": ["Second Indo-Pak War"],
+    "note": "Rann of Kutch clashes in early 1965 were a precursor to the full-scale war."
+  },
+  {
+    "state_name": "Arunachal Pradesh",
+    "capital": "Itanagar",
+    "type": "State",
+    "bordering_countries": ["China", "Myanmar", "Bhutan"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 28.2180, "lng": 94.7278 },
+    "related_wars": ["Sino-Indian War"],
+    "note": "Formerly NEFA; site of the Battle of Walong during the 1962 war with China."
+  },
+  {
+    "state_name": "Sikkim",
+    "capital": "Gangtok",
+    "type": "State",
+    "bordering_countries": ["China", "Nepal", "Bhutan"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 27.5330, "lng": 88.5122 },
+    "related_wars": [],
+    "note": "Strategic border state near the Doklam tri-junction area."
+  },
+  {
+    "state_name": "West Bengal",
+    "capital": "Kolkata",
+    "type": "State",
+    "bordering_countries": ["Bangladesh", "Bhutan", "Nepal"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 22.9868, "lng": 87.8550 },
+    "related_wars": ["Indo-Pak War of 1971 (Bangladesh Liberation War)"],
+    "note": "Received millions of refugees during the 1971 Bangladesh Liberation War."
+  },
+  {
+    "state_name": "Assam",
+    "capital": "Dispur",
+    "type": "State",
+    "bordering_countries": ["Bangladesh", "Bhutan"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 26.2006, "lng": 92.9376 },
+    "related_wars": ["Sino-Indian War"],
+    "note": "Strategically important during the 1962 war with China."
+  },
+  {
+    "state_name": "Himachal Pradesh",
+    "capital": "Shimla",
+    "type": "State",
+    "bordering_countries": ["China"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 31.1048, "lng": 77.1734 },
+    "related_wars": [],
+    "note": "Home state of several Kargil War heroes including Capt. Vikram Batra and Rifleman Sanjay Kumar."
+  },
+  {
+    "state_name": "Uttar Pradesh",
+    "capital": "Lucknow",
+    "type": "State",
+    "bordering_countries": ["Nepal"],
+    "is_border_state": true,
+    "geo_coordinates": { "lat": 26.8467, "lng": 80.9462 },
+    "related_wars": [],
+    "note": "India's most populous state; produced the highest number of Prime Ministers."
+  },
+  {
+    "state_name": "Maharashtra",
+    "capital": "Mumbai",
+    "type": "State",
+    "bordering_countries": [],
+    "is_border_state": false,
+    "geo_coordinates": { "lat": 19.7515, "lng": 75.7139 },
+    "related_wars": [],
+    "note": "Site of the 2008 Mumbai terror attacks (26/11)."
+  }
+]

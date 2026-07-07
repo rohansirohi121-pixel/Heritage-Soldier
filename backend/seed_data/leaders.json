@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Jawaharlal Nehru",
+    "role": "Prime Minister",
+    "party": "Indian National Congress",
+    "born": "1889-11-14",
+    "died": "1964-05-27",
+    "tenure_start": "1947-08-15",
+    "tenure_end": "1964-05-27",
+    "state": "Uttar Pradesh",
+    "key_achievements": [
+      "First Prime Minister of independent India",
+      "Longest-serving PM: 16 years, 286 days",
+      "Architect of India's mixed economy and Five-Year Plans",
+      "Key leader of India's independence movement"
+    ],
+    "bio": "Jawaharlal Nehru led India from independence in 1947 until his death in 1964. Known as the architect of modern India, he laid foundations for India's democratic institutions, planned economy, and non-aligned foreign policy during the Cold War."
+  },
+  {
+    "name": "Lal Bahadur Shastri",
+    "role": "Prime Minister",
+    "party": "Indian National Congress",
+    "born": "1904-10-02",
+    "died": "1966-01-11",
+    "tenure_start": "1964-06-09",
+    "tenure_end": "1966-01-11",
+    "state": "Uttar Pradesh",
+    "key_achievements": [
+      "Led India during the 1965 Indo-Pak War",
+      "Coined the slogan 'Jai Jawan Jai Kisan'",
+      "Signed the Tashkent Declaration with Pakistan in 1966"
+    ],
+    "bio": "Shastri's tenure, though short, is remembered for steering India through the 1965 war with Pakistan and his emphasis on self-reliance in agriculture and defence."
+  },
+  {
+    "name": "Indira Gandhi",
+    "role": "Prime Minister",
+    "party": "Indian National Congress",
+    "born": "1917-11-19",
+    "died": "1984-10-31",
+    "tenure_start": "1966-01-19",
+    "tenure_end": "1977-03-24",
+    "state": "Uttar Pradesh",
+    "key_achievements": [
+      "First and only female Prime Minister of India",
+      "Led India to decisive victory in the 1971 war, leading to Bangladesh's creation",
+      "Oversaw India's first nuclear test (1974)",
+      "Assassinated by her own bodyguards in 1984"
+    ],
+    "bio": "Indira Gandhi served two terms totalling nearly 16 years. Her leadership during the 1971 war remains one of independent India's defining military and political moments."
+  },
+  {
+    "name": "Morarji Desai",
+    "role": "Prime Minister",
+    "party": "Janata Party",
+    "born": "1896-02-29",
+    "died": "1995-04-10",
+    "tenure_start": "1977-03-24",
+    "tenure_end": "1979-07-28",
+    "state": "Gujarat",
+    "key_achievements": [
+      "First non-Congress Prime Minister of India",
+      "Formed government after Congress's defeat post-Emergency"
+    ],
+    "bio": "Morarji Desai's coalition government, formed after the Emergency era, marked the first time a non-Congress party led India."
+  },
+  {
+    "name": "Rajiv Gandhi",
+    "role": "Prime Minister",
+    "party": "Indian National Congress",
+    "born": "1944-08-20",
+    "died": "1991-05-21",
+    "tenure_start": "1984-10-31",
+    "tenure_end": "1989-12-02",
+    "state": "Uttar Pradesh",
+    "key_achievements": [
+      "Youngest Prime Minister of India, assuming office at age 40",
+      "Pushed for computerisation and modernisation of telecom",
+      "Reduced voting age from 21 to 18",
+      "Assassinated by an LTTE suicide bomber in 1991"
+    ],
+    "bio": "Rajiv Gandhi became PM following his mother Indira Gandhi's assassination. His tenure focused on technology modernisation but was also marked by controversies including the Bofors scandal."
+  },
+  {
+    "name": "P.V. Narasimha Rao",
+    "role": "Prime Minister",
+    "party": "Indian National Congress",
+    "born": "1921-06-28",
+    "died": "2004-12-23",
+    "tenure_start": "1991-06-21",
+    "tenure_end": "1996-05-16",
+    "state": "Andhra Pradesh",
+    "key_achievements": [
+      "First Prime Minister from South India",
+      "Launched India's landmark economic liberalisation in 1991",
+      "Appointed Manmohan Singh as Finance Minister"
+    ],
+    "bio": "Rao's government navigated India out of a balance-of-payments crisis through sweeping liberalisation reforms in 1991, fundamentally reshaping the Indian economy."
+  },
+  {
+    "name": "Atal Bihari Vajpayee",
+    "role": "Prime Minister",
+    "party": "Bharatiya Janata Party",
+    "born": "1924-12-25",
+    "died": "2018-08-16",
+    "tenure_start": "1998-03-19",
+    "tenure_end": "2004-05-22",
+    "state": "Uttar Pradesh",
+    "key_achievements": [
+      "First non-Congress PM to complete a full 5-year term",
+      "Led India during the Kargil War (1999) and Pokhran-II nuclear tests (1998)",
+      "First BJP-led National Democratic Alliance government"
+    ],
+    "bio": "Vajpayee's full term from 1999-2004 saw the Kargil War victory, India's nuclear tests, and major infrastructure initiatives like the Golden Quadrilateral highway project."
+  },
+  {
+    "name": "Manmohan Singh",
+    "role": "Prime Minister",
+    "party": "Indian National Congress",
+    "born": "1932-09-26",
+    "died": "2024-12-26",
+    "tenure_start": "2004-05-22",
+    "tenure_end": "2014-05-26",
+    "state": "Assam",
+    "key_achievements": [
+      "First Sikh Prime Minister of India",
+      "Architect of 1991 economic reforms as Finance Minister",
+      "Passed the National Rural Employment Guarantee Act (2005)",
+      "Passed the Right to Information Act (2005)"
+    ],
+    "bio": "An economist by training, Manmohan Singh served two terms as PM after having engineered India's 1991 liberalisation as Finance Minister."
+  },
+  {
+    "name": "Narendra Modi",
+    "role": "Prime Minister",
+    "party": "Bharatiya Janata Party",
+    "born": "1950-09-17",
+    "died": null,
+    "tenure_start": "2014-05-26",
+    "tenure_end": null,
+    "state": "Gujarat",
+    "key_achievements": [
+      "Currently serving third consecutive term since June 2024",
+      "Second-longest serving PM after Nehru",
+      "Introduced GST (Goods and Services Tax)",
+      "Major push for Digital India and infrastructure development"
+    ],
+    "bio": "Narendra Modi has served as India's Prime Minister since 2014, currently in his third term. His tenure has emphasised economic reform, digital governance, and an assertive foreign policy."
+  }
+]
